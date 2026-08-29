@@ -94,10 +94,10 @@ export default function Home() {
               onDragEnd={() => { document.body.style.userSelect = ''; }}
             >
               <div className="relative w-[20rem] h-[45vh]">
-                <Image src='/1.png' fill alt="Glion" className="p-2 object-cover rounded-2xl border-2 border-[#ffffff14] aspect-3/2" draggable={false} onDragStart={(e) => e.preventDefault()}/> 
+                <Image src='/1.png' fill alt="Glion" className="p-2 object-cover rounded-2xl border-2 border-[#ffffff14] aspect-3/2" draggable={false} onDragStart={(e) => e.preventDefault()}/>
               </div>
               <div className="relative w-[20rem] h-[45vh]">
-                <Image src='/2.png' fill alt="Cytora" className="p-2 object-cover rounded-2xl border-2 border-[#ffffff14] aspect-3/2" draggable={false} onDragStart={(e) => e.preventDefault()}/> 
+                <Image src='/2.png' fill alt="Cytora" className="p-2 object-cover rounded-2xl border-2 border-[#ffffff14] aspect-3/2" draggable={false} onDragStart={(e) => e.preventDefault()}/>
               </div>
               <div className="relative w-[20rem] h-[45vh]">
                 <Image src='/4.png' fill alt="MBL Seminars" className="p-2 object-cover rounded-2xl border-2 border-[#ffffff14] aspect-3/2" draggable={false} onDragStart={(e) => e.preventDefault()}/> 
@@ -201,20 +201,32 @@ export default function Home() {
 
             <div className="w-full grid [grid-template-rows:auto_auto_auto] grid-cols-1 gap-2 py-12">
               <div className="gap-2 flex items-stretch justify-between">
-                <Link href="https://cytora.wpengine.com/" target="_blank" className='p-2 border-1 border-[#ffffff14] rounded-2xl bg-[#101010 flex flex-col relative] w-full'>
+                <Link href="https://annoture.com/" target="_blank" className='p-2 border-1 border-[#ffffff14] rounded-2xl bg-[#101010 flex flex-col relative] w-full'>
                   <div className="bg-[#101010] text-[#f8f8f8] rounded-xl flex flex-col h-full relative overflow-hidden">
                     <div className='w-full md:h-[559px] h-[350px] relative'>
-                      <Image src='/2.png' fill alt="Cytora" className="p-2 object-cover rounded-2xl border-2 border-[#ffffff14] aspect-3/2"/> 
+                      <Image src='/annoture.png' fill alt="Annoture" className="p-2 object-cover rounded-2xl border-2 border-[#ffffff14] aspect-3/2"/>
                     </div>
                     <div className='p-6 gap-2 text-left rounded-b-xl flex-col flex'>
                       <p></p>
-                      <h3 className='text-2xl font-semibold'>Cytora· <span className={`${noto.className} text-sm italic`}>Case Study</span></h3>
-                      <p>Using the latest in tech to help customers take risks</p>
+                      <h3 className='text-2xl font-semibold'>Annoture · <span className={`${noto.className} text-sm italic`}>Founder &amp; SaaS Product</span></h3>
+                      <p>A visual QA bug-capture tool I founded and built end-to-end — one click turns a bug into a report with screenshot, URL, browser, OS &amp; DOM element, straight onto a Kanban board.</p>
                     </div>
                   </div>
                 </Link>
               </div>
               <div className="gap-2 flex items-stretch justify-between md:flex-nowrap flex-wrap">
+                <Link href="https://cytora.wpengine.com/" target="_blank" className='p-2 border-1 border-[#ffffff14] rounded-2xl bg-[#101010 flex flex-col relative] md:w-[50%] w-full md:h-[559px] h-auto md:hover:w-[70%] transition-[width] duration-500 ease-in-out'>
+                  <div className="bg-[#101010] text-[#f8f8f8] rounded-xl flex flex-col h-full relative overflow-hidden">
+                    <div className='w-full md:h-[559px] h-[350px] relative'>
+                      <Image src='/2.png' fill alt="Cytora" className="p-2 object-cover rounded-2xl border-2 border-[#ffffff14] aspect-3/2"/>
+                    </div>
+                    <div className='p-6 gap-2 text-left rounded-b-xl flex-col flex'>
+                      <p></p>
+                      <h3 className='text-2xl font-semibold'>Cytora · <span className={`${noto.className} text-sm italic`}>Case Study</span></h3>
+                      <p>Using the latest in tech to help customers take risks</p>
+                    </div>
+                  </div>
+                </Link>
                 <Link href="https://www.metfilmschool.ac.uk/" target="_blank" className='p-2 border-1 border-[#ffffff14] rounded-2xl bg-[#101010 flex flex-col relative] md:w-[50%] w-full md:h-[559px] h-auto md:hover:w-[70%] transition-[width] duration-500 ease-in-out'>
                   <div className="bg-[#101010] text-[#f8f8f8] rounded-xl flex flex-col h-full relative overflow-hidden">
                     <div className='w-full md:h-[559px] h-[350px] relative'>
