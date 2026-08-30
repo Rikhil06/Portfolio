@@ -202,7 +202,7 @@ export default function Home() {
             <div className="w-full grid [grid-template-rows:auto_auto_auto] grid-cols-1 gap-2 py-12">
               <div className="gap-2 flex items-stretch justify-between">
                 <div className='group p-2 border-1 border-[#ffffff14] rounded-2xl bg-[#101010] flex flex-col relative w-full'>
-                  <TransitionLink href="/annoture" className="absolute inset-0 z-10 rounded-2xl"><span className="sr-only">View the Annoture case study</span></TransitionLink>
+                  <TransitionLink href="/case-study/annoture" className="absolute inset-0 z-10 rounded-2xl"><span className="sr-only">View the Annoture case study</span></TransitionLink>
                   <div className="bg-[#101010] text-[#f8f8f8] rounded-xl flex flex-col h-full relative overflow-hidden">
                     <div className='w-full md:h-[559px] h-[350px] relative'>
                       <Image src='/annoture.png' fill alt="Annoture" className="p-2 object-cover rounded-2xl border-2 border-[#ffffff14] aspect-3/2"/>

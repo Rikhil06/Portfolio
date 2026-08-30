@@ -1,7 +1,7 @@
 export default function Head() {
   return (
     <>
-      <link rel="canonical" href="https://www.rikhilmakwana.co.uk/annoture" />
+      <link rel="canonical" href="https://www.rikhilmakwana.co.uk/case-study/annoture" />
       <link rel="icon" href="/favicon.ico" sizes="any" />
       <link rel="icon" href="/favicon-32x32.png" sizes="32x32" />
       <link rel="icon" href="/android-chrome-192x192.png" sizes="192x192" />
@@ -21,7 +21,7 @@ export default function Head() {
         content="Annoture is a visual QA bug-capture SaaS I founded and built end-to-end. A Chrome extension captures a screenshot, URL, browser, OS, and DOM element in one click and sends a developer-ready bug report straight to a Kanban board."
       />
       <meta property="og:site_name" content="Rikhil Makwana - Portfolio" />
-      <meta property="og:url" content="https://www.rikhilmakwana.co.uk/annoture" />
+      <meta property="og:url" content="https://www.rikhilmakwana.co.uk/case-study/annoture" />
       <meta property="og:image" content="https://www.rikhilmakwana.co.uk/annoture.png" />
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="800" />
@@ -29,7 +29,7 @@ export default function Head() {
 
       {/* Twitter */}
       <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:url" content="https://www.rikhilmakwana.co.uk/annoture" />
+      <meta name="twitter:url" content="https://www.rikhilmakwana.co.uk/case-study/annoture" />
       <meta name="twitter:title" content="Annoture — Visual QA Bug Capture | Rikhil Makwana" />
       <meta
         name="twitter:description"
