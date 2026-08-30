@@ -201,18 +201,21 @@ export default function Home() {
 
             <div className="w-full grid [grid-template-rows:auto_auto_auto] grid-cols-1 gap-2 py-12">
               <div className="gap-2 flex items-stretch justify-between">
-                <Link href="https://annoture.com/" target="_blank" className='p-2 border-1 border-[#ffffff14] rounded-2xl bg-[#101010 flex flex-col relative] w-full'>
+                <div className='group p-2 border-1 border-[#ffffff14] rounded-2xl bg-[#101010] flex flex-col relative w-full'>
+                  <TransitionLink href="/annoture" className="absolute inset-0 z-10 rounded-2xl"><span className="sr-only">View the Annoture case study</span></TransitionLink>
                   <div className="bg-[#101010] text-[#f8f8f8] rounded-xl flex flex-col h-full relative overflow-hidden">
                     <div className='w-full md:h-[559px] h-[350px] relative'>
                       <Image src='/annoture.png' fill alt="Annoture" className="p-2 object-cover rounded-2xl border-2 border-[#ffffff14] aspect-3/2"/>
                     </div>
                     <div className='p-6 gap-2 text-left rounded-b-xl flex-col flex'>
-                      <p></p>
-                      <h3 className='text-2xl font-semibold'>Annoture · <span className={`${noto.className} text-sm italic`}>Founder &amp; SaaS Product</span></h3>
+                      <div className="flex items-center justify-between gap-4 flex-wrap">
+                        <h3 className='text-2xl font-semibold'>Annoture · <span className={`${noto.className} text-sm italic`}>Founder &amp; SaaS Product</span></h3>
+                        <Link href="https://annoture.com/" target="_blank" className="relative z-20 flex items-center gap-1 text-sm font-semibold text-[#f8f8f8] underline decoration-1 underline-offset-4 hover:decoration-2 w-fit">Visit annoture.com <IoArrowForward className='-rotate-45' /></Link>
+                      </div>
                       <p>A visual QA bug-capture tool I founded and built end-to-end — one click turns a bug into a report with screenshot, URL, browser, OS &amp; DOM element, straight onto a Kanban board.</p>
                     </div>
                   </div>
-                </Link>
+                </div>
               </div>
               <div className="gap-2 flex items-stretch justify-between md:flex-nowrap flex-wrap">
                 <Link href="https://cytora.wpengine.com/" target="_blank" className='p-2 border-1 border-[#ffffff14] rounded-2xl bg-[#101010 flex flex-col relative] md:w-[50%] w-full md:h-[559px] h-auto md:hover:w-[70%] transition-[width] duration-500 ease-in-out'>
